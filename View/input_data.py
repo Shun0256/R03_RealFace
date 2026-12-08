@@ -52,7 +52,6 @@ CSS = """
 }
 """
 
-
 def update_target_age_range(current_age):
     if current_age is None:
         return gr.Dropdown(choices=[0], value=0)

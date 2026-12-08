@@ -43,7 +43,7 @@ def main():
     print("先にcolab/RealFace_Colab_Server.ipynbで受付サーバーを起動してください。")
     os.environ["REALFACE_COLAB_URL"] = input("Colabの公開URL：https://...gradio.live → ").strip()
     os.environ["REALFACE_COLAB_USER"] = "realface"
-    print("パスワードは * で表示されます（Windows）。Enterで確定、Backspaceで削除、Ctrl+Uで全消去。")
+    print("Colabでのパスワードを設定してください。")
     while True:
         password = masked_password("Colabで設定したパスワード：")
         if password:
