@@ -1,4 +1,5 @@
 # R03_RealFace
+https://summonertype.netlify.app/
 公開URL置き場↓
 
 
